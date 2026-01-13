@@ -1,3 +1,6 @@
+> [!WARNING]  
+> This library is no longer maintained. Please see https://github.com/bogdancondorachi/php-referer-parser.
+
 # referer-parser PHP library
 
 This is the PHP implementation of [referer-parser][referer-parser], the library for extracting search marketing data from referer _(sic)_ URLs.
